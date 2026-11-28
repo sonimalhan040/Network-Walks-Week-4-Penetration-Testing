@@ -79,7 +79,7 @@ All published materials must be sanitized and shared only with appropriate autho
 
 ---
 
-Author: Soni Malhan
+Author: Soni 
 
 Program: Network Walks
 
